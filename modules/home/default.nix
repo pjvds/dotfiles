@@ -53,7 +53,7 @@
   my.node.enable       = true;
   my.hunk.enable       = true;
   my.kanata.enable     = false;
-  my.writetext.enable  = true;
+  my.writetext.enable  = false;
   my.chrome.enable     = true;
   my.z.enable          = true;
   # my.mobile is enabled in modules/darwin/default.nix (darwin-level module)
