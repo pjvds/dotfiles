@@ -231,7 +231,12 @@ Use whatever tools the repo provides. Fix all failures before pushing — a CI f
 ## Communication
 
 * Short, current-state focused. No verbose history unless asked.
-* When uncertain: present options (A/B/C with pros/cons), ask which.
+* When a decision needs user input, present concise, concrete options and identify the recommended choice.
+* For technical choices, include a short inline code snippet in each option showing the relevant code, setting, command, or output. State its practical effect and main tradeoff; avoid labels such as "simple" or "advanced" without explaining the difference.
+* Show only what differs between options. Use before/after snippets when helpful, and omit code for non-technical choices rather than inventing an example.
+* In question forms, put the snippet and its effect in the option label or description so the user can compare choices where they select them.
+* Examples: **A:** `timeout = 30` — fail after 30 seconds; avoids prolonged waits. **B:** `timeout = 120` — allow two minutes; accommodates slower operations.
+* Snippets illustrate choices, not permission to execute them. Keep existing approval requirements for installations, deletions, deployments, and destructive Git operations.
 
 ---
 
