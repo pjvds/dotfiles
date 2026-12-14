@@ -16,7 +16,7 @@
   };
 
   # Homelab-specific casks
-  homebrew.casks = [ "android-studio" "zwift" ];
+  homebrew.casks = [ "android-studio" "zwift" "microsoft-teams" ];
 
   my.rclone.enable = true;
 }
